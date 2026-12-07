@@ -2,9 +2,9 @@ name: Quality Gates
 
 on:
   pull_request:
-    branches: [main]
+    branches: [main, ollie-acceptance]
   push:
-    branches: [main]
+    branches: [main, ollie-acceptance]
   workflow_dispatch:
 
 permissions:

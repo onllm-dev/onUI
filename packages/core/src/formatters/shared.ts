@@ -5,6 +5,11 @@ export function truncate(text: string, maxLength: number): string {
     return text;
   }
 
+  // No room for an ellipsis: hard-cut so the result never exceeds the limit.
+  if (maxLength < 3) {
+    return text.slice(0, Math.max(0, maxLength));
+  }
+
   return `${text.slice(0, maxLength - 3)}...`;
 }
 

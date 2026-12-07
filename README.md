@@ -1,7 +1,7 @@
 # onUI
 ### Annotate Any UI for AI Agents
 
-Lightweight browser extension (Chrome + Edge + Firefox) + local MCP bridge for annotation-first UI pair programming. [accept-base-marker: keep this base edit]
+Lightweight browser extension (Chrome + Edge + Firefox) + local MCP bridge for annotation-first UI pair programming. [accept-base-marker: keep this base edit] [accept-head-marker: keep this head edit]
 
 Powered by [onLLM.dev](https://onllm.dev).
 
